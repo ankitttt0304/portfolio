@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ankit Shah | Portfolio</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav id="nav" class="navbar">
+            <a href="#home" class="nav-logo">Ankit<span>.</span></a>
+
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+            </ul>
+
+            <a href="assets/Ankit_Shah_Resume.pdf" class="resume-btn" download="Ankit_Shah_Resume.pdf">
+                <i class="fa-solid fa-download"></i>
+                Download Resume
+            </a>
+
+            <button type="button" class="menu-btn" id="menu-btn" aria-label="Open menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero section" id="home">
+            <div class="hero-text">
+                <div class="status"><i></i> OPEN TO LEARNING &amp; OPPORTUNITIES</div>
+                <p class="overline">HELLO, I'M</p>
+                <h1>Ankit <em>Shah.</em></h1>
+                <h2>Computer Science Student / Aspiring Web Developer</h2>
+                <p class="intro">
+                    I enjoy turning ideas into clean, responsive web experiences.
+                    I'm learning, building projects, and improving my problem-solving skills.
+                </p>
+
+                <div class="actions">
+                    <a class="btn primary" href="#projects">Explore my work ↗</a>
+                    <a class="btn secondary" href="mailto:ankitshah330440@gmail.com">Contact me</a>
+                </div>
+
+                <div class="socials">
+                    <a href="https://github.com/ankitttt0304" target="_blank" rel="noopener">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/ankit-shah-729a7233a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                    <a href="mailto:ankitshah330440@gmail.com">Email ↗</a>
+                </div>
+            </div>
+
+            <div class="hero-art">
+                <div class="glow"></div>
+                <div class="portrait">
+                    <img src="assets/profile.png" alt="Ankit Shah">
+                </div>
+
+                <div class="float-card top-card">
+                    <span>✦</span>
+                    <div>
+                        <strong>Always learning</strong>
+                        <small>Grow every day</small>
+                    </div>
+                </div>
+
+                <div class="float-card bottom-card">
+                    <span class="code">&lt;/&gt;</span>
+                    <div>
+                        <strong>Building for the web</strong>
+                        <small>Code · Learn · Improve</small>
+                    </div>
+                </div>
+            </div>
+
+            <a class="scroll" href="#about">SCROLL TO EXPLORE ↓</a>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section" id="about">
+            <p class="section-label">01 / ABOUT ME</p>
+            <div class="section-head">
+                <h2>A little about <em>me.</em></h2>
+                <p>Curious by nature. Developer in progress. Focused on getting better with every project.</p>
+            </div>
+
+            <div class="about-grid">
+                <article class="about-box about-copy">
+                    <span class="quote">“</span>
+                    <p>
+                        I'm Ankit Shah, a B.Tech Computer Science and Engineering student
+                        interested in web development and software engineering.
+                    </p>
+                    <p>I enjoy learning how websites work, writing code, and solving problems step by step.</p>
+                </article>
+
+                <article class="about-box mini-box">
+                    <strong>01</strong>
+                    <h3>Learn by building</h3>
+                    <p>Practice through projects and consistent effort.</p>
+                </article>
+
+                <article class="about-box mini-box">
+                    <strong>∞</strong>
+                    <h3>Keep improving</h3>
+                    <p>Curiosity, patience, and problem solving.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section" id="skills">
+            <p class="section-label">02 / MY TOOLKIT</p>
+            <div class="section-head">
+                <h2>Skills I'm <em>building.</em></h2>
+                <p>Technologies and tools I use in my learning journey.</p>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <div class="skill-symbol">⌘</div>
+                    <h3>Frontend</h3>
+                    <div class="tags">
+                        <span>HTML</span><span>CSS</span><span>JavaScript</span><span>React - Learning next</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-symbol">⚙</div>
+                    <h3>Runtime</h3>
+                    <div class="tags"><span>Node.js</span></div>
+                    <p>Exploring server-side JavaScript.</p>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-symbol">⌁</div>
+                    <h3>Tools &amp; Platforms</h3>
+                    <div class="tags">
+                        <span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman</span>
+                    </div>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-symbol">◇</div>
+                    <h3>Core CS</h3>
+                    <div class="tags">
+                        <span>DSA</span><span>Algorithms</span><span>Problem Solving</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- PROJECTS -->
+        <section class="section" id="projects">
+            <p class="section-label">03 / MY PROJECTS</p>
+            <div class="section-head">
+                <h2>Things I'm <em>working on.</em></h2>
+                <p>A growing collection of practice and projects.</p>
+            </div>
+
+            <article class="project">
+                <div class="project-screen">
+                    <div class="window">
+                        <i></i><i></i><i></i>
+                        <span>my-learning-journey</span>
+                    </div>
+                    <div class="fake-code">
+                        <p>01 &nbsp; Web development practice</p>
+                        <p>02 &nbsp; Java and coding exercises</p>
+                        <p>03 &nbsp; Data structures &amp; algorithms</p>
+                        <p class="accent-code">const keepLearning = true;</p>
+                    </div>
+                </div>
+
+                <div class="project-desc">
+                    <p class="tiny-label">GITHUB PROFILE</p>
+                    <h3>My Coding Journey</h3>
+                    <p>Explore my public repositories, coding practice, and learning projects on GitHub.</p>
+                    <div class="tags">
+                        <span>Java</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+                    </div>
+                    <a class="project-link" href="https://github.com/ankitttt0304" target="_blank" rel="noopener">
+                        Explore GitHub repositories ↗
+                    </a>
+                </div>
+            </article>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section" id="education">
+            <p class="section-label">04 / EDUCATION</p>
+            <div class="section-head">
+                <h2>My learning <em>path.</em></h2>
+                <p>Building a strong foundation in computer science.</p>
+            </div>
+
+            <div class="timeline">
+                <span class="timeline-dot"></span>
+                <div>
+                    <p class="tiny-label">CURRENTLY PURSUING</p>
+                    <h3>Bachelor of Technology - Computer Science &amp; Engineering</h3>
+                    <p>Technocrats Institute of Technology, Bhopal</p>
+                    <small>Coursework, coding practice, and hands-on development.</small>
+                </div>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS -->
+        <section class="section" id="certifications">
+            <p class="section-label">05 / CERTIFICATIONS</p>
+            <div class="section-head">
+                <h2>My <em>certifications.</em></h2>
+                <p>Courses and skill tests I've completed.</p>
+            </div>
+
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <h3>Java (Basic) Skill Certification</h3>
+                    <p>HackerRank · December 2026</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Lab: Troubleshoot Your Code Using IBM Bob</h3>
+                    <p>IBM SkillsBuild · November 2026</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Legacy JavaScript Algorithms and Data Structures V7</h3>
+                    <p>freeCodeCamp · August 2026</p>
+                </article>
+                <article class="skill-card">
+                    <h3>Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate</h3>
+                    <p>Oracle University · November 2025</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <p class="section-label">06 / GET IN TOUCH</p>
+
+            <div class="contact-panel">
+                <div>
+                    <p class="overline">HAVE A PROJECT OR AN OPPORTUNITY?</p>
+                    <h2>Let's make something <em>great.</em></h2>
+                    <p>I'm always interested in learning, collaborating, and connecting with people in tech.</p>
+                </div>
+                <a class="btn primary" href="mailto:ankitshah330440@gmail.com">Say hello ↗</a>
+            </div>
+
+            <div class="contact-row">
+                <a href="mailto:ankitshah330440@gmail.com">ankitshah330440@gmail.com</a>
+                <div>
+                    <a href="https://github.com/ankitttt0304" target="_blank" rel="noopener">GitHub ↗</a>
+                    <a href="https://www.linkedin.com/in/ankit-shah-729a7233a/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a class="logo" href="#home">Ankit<span>.</span></a>
+        <p>Designed &amp; built by Ankit Shah · <span id="year"></span></p>
+        <a href="#home">BACK TO TOP ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
